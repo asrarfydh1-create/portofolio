@@ -1,0 +1,13 @@
+.header {
+  display: flex;
+  justify-content: space-around;
+  border-bottom: 1px green solid;
+  background-color: cornflowerblue;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 25px;
+}
